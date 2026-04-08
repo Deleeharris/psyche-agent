@@ -1,4 +1,7 @@
 .env
+../../x:/Psyche-Agent/__pycache__
 USER.md
 SOUL.md
 IDENTITY.md
+AGENTS.md
+psyche.db

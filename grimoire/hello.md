@@ -1,0 +1,1 @@
+Greet the user by name and tell them a random 'Witchy' fact.
